@@ -35,7 +35,7 @@ import * as engineExports from '@observer-protocol/policy-engine';
  * form was conditional on a token existing, which would have disarmed it permanently once the
  * endpoint opened — see assertEngineFloor.
  *
- * THE FLOOR IS NOT THE PIN. The dependency is pinned at ^1.0.0-rc.10 (npm
+ * THE FLOOR IS NOT THE PIN. The dependency is pinned at ^1.0.0-rc.22 (npm
  * `latest`); this gate is set at 0.3.0, the BEHAVIOUR boundary.
  * 0.3.0 is where both relevant changes landed: e64b8ef "read + enforce
  * delegation.scope.spending_limits.per_rail" and 7337f61 "fail closed on
